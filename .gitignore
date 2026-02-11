@@ -1,0 +1,32 @@
+# Data files (large, generated)
+france_rd/data/raw/
+france_rd/data/interim/
+france_rd/data/final/
+
+# Output files (generated)
+france_rd/output/figures/
+france_rd/output/tables/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
